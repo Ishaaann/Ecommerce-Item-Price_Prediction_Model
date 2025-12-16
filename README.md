@@ -1,3 +1,4 @@
+## I am currently in process of improving this model
 # 🏷️ Multimodal Product Price Prediction
 
 This project focuses on predicting product prices from a large-scale multimodal dataset, which combined textual product descriptions and corresponding product images. The effort was part of a competitive machine learning challenge, utilizing a dataset comprising **75,000 training samples** and **75,000 test samples**.
